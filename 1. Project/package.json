@@ -1,0 +1,21 @@
+{
+  "name": "1.-project",
+  "version": "1.0.0",
+  "description": "Learning Cypress testing tool",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open --e2e --browser chrome"
+  },
+  "keywords": [
+    "cypress",
+    "javascript",
+    "testing"
+  ],
+  "author": "MHruska",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "cypress": "^15.19.0",
+    "typescript": "^5.9.2"
+  }
+}
