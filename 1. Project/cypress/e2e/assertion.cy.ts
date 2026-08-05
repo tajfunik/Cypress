@@ -9,6 +9,7 @@ describe('Test pre assertion', () =>{
 
 
     //Implicitne pouziva "should", "and" a dalsie
+    //should mozme pouzit iba na Cypress chainable objekt (nie na jQuery objekt)
     //Spusta sa cely cas pocas nejakeho intervalu (bud je true a sa ukonci alebo sa spusta az kym dany interval neskonci)
     it.skip('Test 1', () =>{
         cy.get('button#updatingButton')
@@ -23,6 +24,7 @@ describe('Test pre assertion', () =>{
     it.skip('Test 2', () =>{
         cy.get('button#updatingButton')
           .then( (btn) =>{
+            //btn - jQuery objekt
             expect(btn).to.have.text("Button That Should Change it's Name Based on Input Value");
             expect(btn).to.be.visible;
             expect(btn).to.contain.text("Button That Should")

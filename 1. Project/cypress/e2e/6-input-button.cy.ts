@@ -11,5 +11,12 @@ describe('Button testing', () =>{
         cy.get('button#updatingButton')
             .click()
             .should('have.text', 'Martin')
+
+        cy.get('button#updatingButton')
+            .click()
+            .then( (button)=>{
+                expect(button).to.have.text('Martin');
+                
+            })
     })
 })
