@@ -11,7 +11,9 @@ describe('Progress bar', () => {
     it('Click', () => {
         cy.visit('/click');
         cy.get('button#badButton')
-            .click()
+            .click();
+        cy.wait(10000);
+        cy.get('button#badButton')
             .should('have.class', 'btn-success');
     });
 
