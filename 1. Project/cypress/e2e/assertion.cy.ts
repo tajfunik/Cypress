@@ -1,6 +1,6 @@
-//Assertion
-//Overenie alebo kontrola stavu
 
+//Assertion
+//Overenie alebo kontrola stavu ci sa nieco splnilo alebo nie
 describe('Test pre assertion', () =>{
 
     beforeEach('Navstivme tuto stranku', ()=>{
@@ -8,7 +8,8 @@ describe('Test pre assertion', () =>{
     })
 
 
-    //Implicitne pouziva "should", "and" a dalsie
+    //Implicitne 
+    //Pouziva "should", "and" a dalsie
     //should mozme pouzit iba na Cypress chainable objekt (nie na jQuery objekt)
     //Spusta sa cely cas pocas nejakeho intervalu (bud je true a sa ukonci alebo sa spusta az kym dany interval neskonci)
     it.skip('Test 1', () =>{
@@ -19,7 +20,8 @@ describe('Test pre assertion', () =>{
     })
 
 
-    //Explicitne pouziva "expect" a "then"
+    //Explicitne 
+    //Pouziva "expect" a "then"
     //Spusti sa iba raz a vyhodnoti sa true/false
     it.skip('Test 2', () =>{
         cy.get('button#updatingButton')
